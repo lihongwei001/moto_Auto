@@ -122,7 +122,7 @@ def step_test():
     # 9. 关闭飞行模式
     print("9. 关闭飞行模式")
     d(text="飞行模式").click()
-    time.sleep(9)
+    time.sleep(6)
 
     # 10. 检查网络恢复
     print("10. 检查网络是否恢复")

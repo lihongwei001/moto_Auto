@@ -1,3 +1,5 @@
+import time
+
 from common.base_page import BasePage, WaitTimeoutError
 from common.log_util import logger
 
@@ -7,8 +9,8 @@ class SmsPage(BasePage):
     receiver_input = "xpath://android.widget.ScrollView"
     content_input = "resourceId:com.android.messaging:id/compose_message_text"
     sim_card_select = "resourceId:com.android.messaging:id/rl_sim_select"
-    sms_sim1 = "xpath://*[@resource-id='com.android.messaging:id/sim_icon']"
-    sms_sim2 = "xpath:(//*[@resource-id='com.android.messaging:id/sim_icon'])[2]"
+    sms_sim1 = "xpath://*[@resource-id='com.android.messaging:id/ll_item']"
+    sms_sim2 = "xpath:(//*[@resource-id='com.android.messaging:id/ll_item'])[2]"
     send_btn = "resourceId:com.android.messaging:id/send_icon"
     latest_sms_content_selector = "resourceId:com.android.messaging:id/conversation_snippet"
 

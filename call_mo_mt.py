@@ -116,6 +116,7 @@ def dial_call(dev, target_phone):
 def answer_incoming(dev):
     """adb按键接听来电"""
     print(f"[{dev.serial}] 执行adb接听按键 KEYCODE_CALL=5")
+    time.sleep(3)
     dev.shell("input keyevent 5")
     time.sleep(4)
 

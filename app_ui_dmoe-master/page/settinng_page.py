@@ -17,6 +17,9 @@ class SettingPage(BasePage):
         """关闭设置"""
         self.driver.app_stop("com.android.settings")
         # self.driver.press("back")
+    def open_dual_sim_card_app(self):
+        """打开双sim卡设置"""
+        self.driver.app_start("com.motorola.msimsettings", activity="com.motorola.msimsettings.core.spa.SpaActivity", stop=False)
     def click_network(self):
         """打开网络与互联网"""
         self.wait_element(self.network)
